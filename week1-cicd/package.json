@@ -4,7 +4,7 @@
   "description": "Sample Node.js app for CI/CD demo",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "author": "",
   "license": "MIT",
